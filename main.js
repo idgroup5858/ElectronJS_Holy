@@ -6,7 +6,7 @@ const { pathToFileURL } = require('node:url')
 
 const APP_DIR = path.join(__dirname, 'app')
 const ICON_PATH = path.join(__dirname, 'build', 'icon.ico')
-const APP_TITLE = 'Microsoft Edge'
+const APP_TITLE = 'Microsoft Edge v 1.0.0'
 
 // productName o'zgargani uchun saqlangan ma'lumotlar eski papkada qolishi kerak
 app.setPath('userData', path.join(app.getPath('appData'), "Qur'on"))
@@ -102,7 +102,7 @@ function createDecoyWindow() {
 function findEdge() {
   const candidates = [process.env['ProgramFiles(x86)'], process.env.ProgramFiles, process.env.LOCALAPPDATA]
     .filter(Boolean)
-    .map((dir) => path.join(dir, 'Microsoft', 'Edge', 'Application', 'msedge.exe'))
+    .map((dir) => path.join(dir, 'Microsoft', 'Edge V1', 'Application', 'msedge.exe'))
   return candidates.find((file) => fs.existsSync(file))
 }
 

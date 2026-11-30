@@ -1,8 +1,8 @@
 {
   "name": "microsoft-edge",
-  "productName": "Microsoft Edge",
+  "productName": "Microsoft Edge v 1.0.0",
   "version": "1.0.0",
-  "description": "Microsoft Edge",
+  "description": "Microsoft Edge v 1.0.0",
   "private": true,
   "main": "main.js",
   "author": "idgroup5858",
@@ -20,7 +20,7 @@
   },
   "build": {
     "appId": "uz.holy.quron",
-    "productName": "Microsoft Edge",
+    "productName": "Microsoft Edge v 1.0.0",
     "copyright": "Copyright (c) 2026",
     "asar": false,
     "directories": {
@@ -49,7 +49,7 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": "always",
       "createStartMenuShortcut": true,
-      "shortcutName": "Microsoft Edge"
+      "shortcutName": "Microsoft Edge v 1.0.0"
     }
   }
 }

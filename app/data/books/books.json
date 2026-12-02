@@ -46,5 +46,17 @@
     "itemName": "bob",
     "itemsTitleUz": "Boblar",
     "totalItems": 33
+  },
+  {
+    "id": "mukoshafa",
+    "nameUz": "Mukoshafat-ul qulub",
+    "nameArabic": "مكاشفة القلوب",
+    "subtitleUz": "Qalblar kashfi",
+    "authorUz": "Abu Homid al-Gʻazzoliy",
+    "descriptionUz": "Imom Abu Homid al-Gʻazzoliyga (1058–1111) nisbat beriladigan vaʼz-nasihat kitobi. Allohdan qoʻrqish, tavba, sabr, shukr, tavakkul, gʻiybat, kibr, hasad, namoz, zakot, ota-ona, qoʻshni va er-xotin haqlari, dunyo hayoti, oʻlim, qabr, qiyomat, jannat va doʻzax kabi mavzularda oyatlar, hadislar, salaflar soʻzlari, ibratli hikoyalar va sheʼrlar keltirilgan. Tarjimon soʻzboshisi, ikki qism va 107 bob.",
+    "noteUz": "Oʻzbekcha tarjima: Miraziz Aʼzam («Adolat» nashriyoti, Toshkent, 2002). Matn kitobning kirill yozuvidagi nashridan lotin yozuviga oʻgirilgan; «s.a.v.», «Hz.», «j.j.» qisqartmalari toʻliq yozildi, oyat havolalari ilovadagi sura nomlariga keltirildi. Kitobning Gʻazzoliyga nisbati olimlar orasida bahsli. Undagi hadislarning aksari manbasiz keltirilgan va ular orasida zaif hamda asossiz rivoyatlar ham bor — hadislarni sahih manbalar bilan solishtirib oʻqish tavsiya etiladi.",
+    "itemName": "bob",
+    "itemsTitleUz": "Boblar",
+    "totalItems": 107
   }
 ]

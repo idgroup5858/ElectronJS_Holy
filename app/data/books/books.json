@@ -58,5 +58,18 @@
     "itemName": "bob",
     "itemsTitleUz": "Boblar",
     "totalItems": 107
+  },
+  {
+    "id": "talbis",
+    "nameUz": "Talbisu Iblis",
+    "nameArabic": "تلبيس إبليس",
+    "subtitleUz": "Iblisning aldovlari",
+    "authorUz": "Abuʼl-Faraj ibn Javziy",
+    "descriptionUz": "Bagʻdodlik hanbaliy olim, muhaddis va vaʼzxon Abuʼl-Faraj ibn Javziyning (vaf. 1201, Bagʻdod) mashhur asari. Shaytonning insonlarni aldash yoʻllari — sofistlar, faylasuflar, turli din va firqalar, xavorij, rofiziy va botiniylar, qorilar, muhaddislar, faqihlar, vaʼzxonlar, hukmdorlar, obidlar, zohidlar, soʻfiylar va avomni qanday adashtirgani — Qurʼon, Sunnat va salaflar soʻzlari bilan fosh qilinadi. Soʻzboshi, muallif haqida, muallif muqaddimasi va 14 bob.",
+    "noteUz": "Oʻzbekcha tarjima «Dar as-Sunnah» nashriyotining inglizcha «The Devil's Deceptions» nashridan qilingan (tarjimon koʻrsatilmagan) va arabcha asl matn bilan solishtirilmagan. Matn asl kitob betlari boʻyicha berilgan: bob ochilganda uning betlari chiqadi. Rivoyatlar raqami inglizcha nashrdagidek; bob oxiridagi izohlar (rivoyat manbalari) har betning ostiga koʻchirildi, shuning uchun faqat izohlardan iborat betlar (45, 63, 189, 215, 226, 432–434, 460) alohida koʻrsatilmaydi. Oyatlar ilovadagi sura nomlari bilan keltirildi. Kitobdagi soʻfiylar va boshqa toifalar haqidagi tanqid va baholar muallifga tegishli; rivoyatlar orasida zaiflari ham bor — izohlardagi manbalarga qarab oʻqish tavsiya etiladi.",
+    "itemName": "bob",
+    "itemsTitleUz": "Boblar",
+    "totalItems": 14,
+    "totalPages": 430
   }
 ]
